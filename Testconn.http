@@ -1,0 +1,19 @@
+### GET
+
+GET http://localhost:4004/odata/v4/contactsdata/Contacts
+Content-Type: application/json
+
+
+### POST
+
+POST http://localhost:4004/odata/v4/contactsdata/Contacts
+Content-Type: application/json
+
+{
+
+"fname": "Elena111",
+"lname": "Rodriguez1111",
+"email": "elena.r111@workmail.net"
+
+    
+}
